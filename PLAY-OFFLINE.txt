@@ -1,0 +1,8 @@
+Case files: offline copy
+
+Unzip this folder, open a terminal in it, and run ONE of these:
+  python3 -m http.server 8080        (Windows: py -m http.server 8080)
+  npx --yes serve -l 8080 .          (needs Node.js)
+
+Then open http://localhost:8080 in your browser. No internet needed.
+Progress is saved in that browser on this computer.
